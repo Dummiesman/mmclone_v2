@@ -1,5 +1,5 @@
 # mmclone_v2
-Unity recreation/port of Midtown Madness 2
+Unity recreation/port of Midtown Madness 2 | Not vibe coded!
 
 Bring your own assets, this repo contains code only.
 
